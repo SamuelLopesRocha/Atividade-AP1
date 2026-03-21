@@ -4,7 +4,6 @@
 int main() {
     printf("=== DEMONSTRACAO STRING UTILS ===\n\n");
 
-    /* 1. VARIÁVEIS DE TESTE */
     char texto[100] = "  exemplo de TESTE 123  ";
     char nome[100] = "vinicius silva santos";
     char iniciais[20];
@@ -14,7 +13,6 @@ int main() {
 
     printf("Texto base: '%s'\n\n", texto);
 
-    /* 2. CONTAGENS E VERIFICAÇÕES */
     printf("[CONTAGENS]\n");
     printf("Vogais em '%s': %d\n", texto, contar_vogais(texto));
     printf("Consoantes em '%s': %d\n", texto, contar_consoantes(texto));
@@ -24,7 +22,6 @@ int main() {
     printf("Ocorrencias de 'e' em '%s': %d\n", texto, contar_ocorrencias(texto, 'e'));
     printf("Substring 'ex' em '%s': %d\n\n", texto, contar_substring(texto, "ex"));
 
-    /* 3. CONVERSÕES E MODIFICAÇÕES */
     printf("[MODIFICACOES]\n");
     
     char mod[100] = "Programacao em C";
@@ -45,12 +42,10 @@ int main() {
     substituir_caractere(subs, 'a', 'o');
     printf("Substituindo 'a' por 'o' em banana: %s\n\n", subs);
 
-    /* 4. BUSCA DE ÍNDICES */
     printf("[BUSCA]\n");
     printf("Primeiro indice de 'n' em 'banana': %d\n", primeiro_indice("banana", 'n'));
     printf("Ultimo indice de 'n' em 'banana': %d\n\n", ultimo_indice("banana", 'n'));
 
-    /* 5. LÓGICA COMPLEXA (PALÍNDROMO, ANAGRAMA, INICIAIS) */
     printf("[LOGICA]\n");
     printf("'%s' eh palindromo? %s\n", palindromo_bom, eh_palindromo(palindromo_bom) ? "SIM" : "NAO");
     printf("'%s' e '%s' sao anagramas? %s\n", anagrama1, anagrama2, eh_anagrama(anagrama1, anagrama2) ? "SIM" : "NAO");
@@ -62,7 +57,6 @@ int main() {
     capitalizar_palavras(cap);
     printf("Capitalizado: %s\n\n", cap);
 
-    /* 6. VALIDAÇÕES ESTRITAS */
     printf("[VALIDACOES]\n");
     printf("'12345' eh numerico? %d\n", eh_numerico("12345"));
     printf("'abcDE' eh alfabetico? %d\n", eh_alfabetico("abcDE"));

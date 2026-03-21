@@ -1,9 +1,7 @@
 #ifndef STRING_UTILS_H
 #define STRING_UTILS_H
 
-/* ========================================================================= */
-/* Funções solicitadas na atividade                                          */
-/* ========================================================================= */
+/* Funções  da atividade abaixo */
 
 int contar_vogais(const char *str);
 int contar_consoantes(const char *str);

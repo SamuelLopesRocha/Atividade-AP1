@@ -26,7 +26,7 @@ char para_maiusculo(char c){
     return c;
 }
 
-/* ======================= */
+/* ============================================================================== */
 
 int contar_vogais(const char *str){
     int c=0;
@@ -150,7 +150,6 @@ void remover_espacos_extras(char *str){
 
     int i=0,j=0,esp=0;
 
-    // verifica se só tem espaços
     int so_espaco = 1;
     for(int k=0; str[k]; k++){
         if(str[k] != ' '){
@@ -159,13 +158,11 @@ void remover_espacos_extras(char *str){
         }
     }
 
-    // CORREÇÃO: agora vira string vazia
     if(so_espaco){
         str[0] = '\0';
         return;
     }
 
-    // remove espaços iniciais
     while(str[i]==' ') i++;
 
     for(;str[i];i++){
@@ -181,7 +178,6 @@ void remover_espacos_extras(char *str){
         }
     }
 
-    // remove espaço final
     if(j>0 && str[j-1]==' ')
         j--;
 
@@ -220,7 +216,6 @@ void extrair_iniciais(char *destino, const char *nome) {
             nova = 0;
         }
 
-        /* Usando a nova função para reconhecer qualquer tipo de espaçamento */
         if(eh_separador(nome[i])) {
             nova = 1;
         }
@@ -256,7 +251,6 @@ int contar_digitos(const char *str){
     return c;
 }
 
-// CORREÇÃO AQUI
 int eh_alfabetico(const char *str){
 
     if(str[0] == '\0') return 0;
@@ -268,7 +262,6 @@ int eh_alfabetico(const char *str){
     return 1;
 }
 
-// CORREÇÃO AQUI
 int eh_numerico(const char *str){
 
     if(str[0] == '\0') return 0;
@@ -292,7 +285,6 @@ void capitalizar_palavras(char *str) {
             str[i] = para_minusculo(str[i]);
         }
 
-        /* Usando a nova função para reconhecer qualquer tipo de espaçamento */
         if(eh_separador(str[i])) {
             nova = 1;
         }
